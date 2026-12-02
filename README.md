@@ -60,12 +60,3 @@ This is my first Git Repository
  <li>git reset --hard linkcommit hash (for local) </li>
 </ol>
 
-
-cd your-project-folder
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/R-Rubab/repo-name.git
-git remote add origin git@github-ruby:R-Rubab/repo-name.git
-git push -u origin main
